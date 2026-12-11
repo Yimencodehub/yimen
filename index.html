@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Carter — Professional Portfolio | Web Developer & UI Designer</title>
+  <meta name="description" content="Professional portfolio of Alex Carter — Web Developer & UI Designer building fast, modern, user-friendly websites and apps." />
+  <meta property="og:title" content="Alex Carter — Professional Portfolio" />
+  <meta property="og:description" content="Web Developer & UI Designer. View projects, skills, experience and get in touch." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%236366f1%22/><text x=%2250%22 y=%2268%22 font-size=%2252%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial%22 font-weight=%22bold%22>AC</text></svg>" />
+</head>
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar">
+    <nav class="nav container">
+      <a href="#home" class="logo">alex<span>.</span>carter</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact" class="btn btn-nav">Hire Me</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" aria-label="Toggle dark mode" title="Dark / Light">🌙</button>
+        <button id="menuBtn" aria-label="Open menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text reveal">
+        <span class="badge">● Available for new projects</span>
+        <h1>Hi, I'm Alex Carter.<br />I build <span class="gradient">websites that get hired, clicked &amp; remembered.</span></h1>
+        <p class="hero-role">Web Developer &amp; UI Designer — 5+ years turning ideas into fast, beautiful, conversion-focused digital products.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary">View My Work ↓</a>
+          <a href="#contact" class="btn btn-outline">Let's Talk</a>
+          <a href="#" class="btn btn-ghost" onclick="window.print();return false;">⬇ Download CV</a>
+        </div>
+        <div class="stats">
+          <div><strong><span class="count" data-target="48">0</span>+</strong><small>Projects Done</small></div>
+          <div><strong><span class="count" data-target="5">0</span> Years</strong><small>Experience</small></div>
+          <div><strong><span class="count" data-target="32">0</span></strong><small>Happy Clients</small></div>
+          <div><strong>100%</strong><small>On-time Delivery</small></div>
+        </div>
+        <div class="socials">
+          <a href="#" aria-label="GitHub">GitHub</a><a href="#" aria-label="LinkedIn">LinkedIn</a><a href="#" aria-label="Twitter / X">X</a><a href="#" aria-label="Dribbble">Dribbble</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="avatar-card">
+          <div class="avatar">AC</div>
+          <h3>Alex Carter</h3>
+          <p>Web Developer &amp; UI Designer</p>
+          <div class="mini-tags"><span>HTML/CSS</span><span>JavaScript</span><span>React</span><span>Figma</span></div>
+          <div class="floating f1">⭐ 5.0 Client Rating</div>
+          <div class="floating f2">🚀 48+ Projects Shipped</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track">
+    <span>HTML5 ✦ CSS3 ✦ JavaScript ✦ React ✦ UI/UX Design ✦ Responsive Design ✦ Figma ✦ Git ✦ SEO ✦ WordPress ✦&nbsp;</span>
+    <span>HTML5 ✦ CSS3 ✦ JavaScript ✦ React ✦ UI/UX Design ✦ Responsive Design ✦ Figma ✦ Git ✦ SEO ✦ WordPress ✦&nbsp;</span>
+  </div></div>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section">
+    <div class="container two-col">
+      <div class="reveal">
+        <p class="eyebrow">ABOUT ME</p>
+        <h2>Professional, reliable &amp; obsessed with clean design.</h2>
+        <p>I help startups, businesses and creators launch websites that look premium and perform fast on every device. My approach: clear communication, clean code, and design that guides visitors to take action.</p>
+        <ul class="checklist">
+          <li>✓ Responsive, mobile-first websites</li>
+          <li>✓ Fast loading &amp; SEO-friendly</li>
+          <li>✓ Clean, maintainable code</li>
+          <li>✓ On-time delivery with regular updates</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Work With Me →</a>
+      </div>
+      <div class="skills reveal">
+        <h3>My Skills</h3>
+        <div class="skill"><div class="skill-head"><span>HTML / CSS</span><span>95%</span></div><div class="bar"><i data-w="95"></i></div></div>
+        <div class="skill"><div class="skill-head"><span>JavaScript</span><span>90%</span></div><div class="bar"><i data-w="90"></i></div></div>
+        <div class="skill"><div class="skill-head"><span>React / Frontend</span><span>85%</span></div><div class="bar"><i data-w="85"></i></div></div>
+        <div class="skill"><div class="skill-head"><span>UI / UX Design (Figma)</span><span>88%</span></div><div class="bar"><i data-w="88"></i></div></div>
+        <div class="skill"><div class="skill-head"><span>Backend / APIs</span><span>75%</span></div><div class="bar"><i data-w="75"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="section alt">
+    <div class="container">
+      <p class="eyebrow center">WHAT I OFFER</p>
+      <h2 class="center">Services that grow your business</h2>
+      <div class="grid3">
+        <article class="card reveal"><div class="icon">🌐</div><h3>Website Development</h3><p>Modern, fast, responsive business websites, landing pages and portfolios.</p><span class="price">From $499</span></article>
+        <article class="card reveal"><div class="icon">🎨</div><h3>UI / UX Design</h3><p>Clean interfaces and user journeys designed in Figma before a line of code.</p><span class="price">From $299</span></article>
+        <article class="card reveal"><div class="icon">🛒</div><h3>E-commerce Stores</h3><p>Online stores with product pages, cart and checkout built to sell.</p><span class="price">From $899</span></article>
+        <article class="card reveal"><div class="icon">⚡</div><h3>Performance &amp; SEO</h3><p>Speed optimization, accessibility and on-page SEO so Google finds you.</p><span class="price">From $199</span></article>
+        <article class="card reveal"><div class="icon">🔧</div><h3>Maintenance &amp; Support</h3><p>Updates, fixes and improvements so your site stays secure and fresh.</p><span class="price">From $49/mo</span></article>
+        <article class="card reveal"><div class="icon">💡</div><h3>Consulting</h3><p>Honest advice on tech, design and strategy for your next launch.</p><span class="price">From $39/hr</span></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section">
+    <div class="container">
+      <p class="eyebrow center">PORTFOLIO</p>
+      <h2 class="center">Featured Projects</h2>
+      <p class="center muted">Real work, real results. Click a category to filter.</p>
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="web">Websites</button>
+        <button class="filter" data-filter="app">Web Apps</button>
+        <button class="filter" data-filter="ui">UI Design</button>
+        <button class="filter" data-filter="shop">E-commerce</button>
+      </div>
+      <div class="grid3" id="projectGrid">
+        <article class="project reveal" data-cat="web"><div class="thumb t1">🏢<span>Corporate</span></div><div class="p-body"><h3>Nova Studio Website</h3><p>Company site with +124% enquiries after redesign.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div><a href="#contact">View Case Study →</a></div></article>
+        <article class="project reveal" data-cat="shop"><div class="thumb t2">🛍️<span>E-commerce</span></div><div class="p-body"><h3>Luna Fashion Store</h3><p>Shop with cart &amp; checkout. 3.2× more sales in 60 days.</p><div class="tags"><span>React</span><span>Stripe</span></div><a href="#contact">View Case Study →</a></div></article>
+        <article class="project reveal" data-cat="app"><div class="thumb t3">📊<span>Dashboard</span></div><div class="p-body"><h3>PulseFit Dashboard</h3><p>Fitness analytics app with charts &amp; goals tracking.</p><div class="tags"><span>JavaScript</span><span>API</span></div><a href="#contact">View Case Study →</a></div></article>
+        <article class="project reveal" data-cat="ui"><div class="thumb t4">📱<span>UI / UX</span></div><div class="p-body"><h3>Bankly App Design</h3><p>Mobile banking UI kit — 40+ screens in Figma.</p><div class="tags"><span>Figma</span><span>UI Kit</span></div><a href="#contact">View Case Study →</a></div></article>
+        <article class="project reveal" data-cat="web"><div class="thumb t5">🍽️<span>Restaurant</span></div><div class="p-body"><h3>Saffron Restaurant</h3><p>Menu, reservations &amp; online ordering for a local chain.</p><div class="tags"><span>Web</span><span>Booking</span></div><a href="#contact">View Case Study →</a></div></article>
+        <article class="project reveal" data-cat="app"><div class="thumb t6">🎓<span>Education</span></div><div class="p-body"><h3>LearnHub Platform</h3><p>Online courses platform used by 10,000+ students.</p><div class="tags"><span>React</span><span>Node</span></div><a href="#contact">View Case Study →</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience" class="section alt">
+    <div class="container">
+      <p class="eyebrow center">CAREER JOURNEY</p>
+      <h2 class="center">Experience &amp; Education</h2>
+      <div class="timeline">
+        <div class="tl-item reveal"><span class="dot"></span><small>2023 — Present</small><h3>Senior Frontend Developer · Nova Studio</h3><p>Leading website builds for 20+ clients; improved avg. PageSpeed from 58 to 94.</p></div>
+        <div class="tl-item reveal"><span class="dot"></span><small>2021 — 2023</small><h3>UI Developer · Freelance</h3><p>Delivered 30+ websites and stores for startups across US, UK &amp; EU.</p></div>
+        <div class="tl-item reveal"><span class="dot"></span><small>2020 — 2021</small><h3>Junior Web Developer · BrightWeb</h3><p>Built responsive marketing sites and landing pages with HTML, CSS &amp; JS.</p></div>
+        <div class="tl-item reveal"><span class="dot"></span><small>2019 — 2020</small><h3>B.Sc. Computer Science</h3><p>Graduated with honors. Thesis on human-centered web design.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <p class="eyebrow center">CLIENT REVIEWS</p>
+      <h2 class="center">What clients say</h2>
+      <div class="testi-box reveal">
+        <p id="testiText">“Alex rebuilt our website and enquiries doubled within a month. Professional, fast and great communication.”</p>
+        <strong id="testiName">Sarah Mitchell</strong><small id="testiRole">Owner, Nova Studio · ★★★★★</small>
+        <div class="testi-btns"><button id="prevT">←</button><button id="nextT">→</button></div>
+      </div>
+      <div class="cta-banner reveal">
+        <h3>Have a project in mind?</h3><p>Let's build something professional together — reply within 24 hours.</p>
+        <a href="#contact" class="btn btn-light">Start a Project →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section alt">
+    <div class="container two-col">
+      <div class="reveal">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Let's work together</h2>
+        <p class="muted">Tell me about your project — budget, timeline and goals. No spam, no obligation.</p>
+        <ul class="contact-info">
+          <li>✉️ <a href="mailto:hello@alexcarter.dev">hello@alexcarter.dev</a></li>
+          <li>📞 <a href="tel:+10000000000">+1 (000) 000-0000</a></li>
+          <li>📍 Remote · Worldwide available</li>
+          <li>🕒 Mon–Fri, 9am–6pm</li>
+        </ul>
+      </div>
+      <form id="contactForm" class="card reveal" novalidate>
+        <label>Your name *<input required name="name" placeholder="John Smith" /></label>
+        <label>Email *<input required type="email" name="email" placeholder="you@email.com" /></label>
+        <label>Service needed
+          <select name="service"><option>Website Development</option><option>UI/UX Design</option><option>E-commerce</option><option>SEO / Performance</option><option>Other</option></select>
+        </label>
+        <label>Project details *<textarea required name="message" rows="4" placeholder="I need a website for my business..."></textarea></label>
+        <button class="btn btn-primary w100" type="submit">Send Message ✉</button>
+        <p id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div><a href="#home" class="logo light">alex<span>.</span>carter</a><p>Professional websites that look great and grow businesses.</p></div>
+      <nav><strong>Quick Links</strong><a href="#about">About</a><a href="#projects">Projects</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+      <nav><strong>Connect</strong><a href="#">GitHub</a><a href="#">LinkedIn</a><a href="#">Dribbble</a><a href="#">X / Twitter</a></nav>
+    </div>
+    <p class="copy">© <span id="year"></span> Alex Carter. All rights reserved. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+  <button id="topBtn" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
